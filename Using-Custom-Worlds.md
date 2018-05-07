@@ -1,10 +1,10 @@
-If you have built a custom Unreal world using the Holodeck back-end (https://github.com/BYU-PCCL/Holodeck) you can now follow this tutorial to use it for training agents from the python bindings.
+If you have built a custom Unreal world using the [Holodeck backend](https://github.com/BYU-PCCL/Holodeck) you can now follow this tutorial to use it for training agents from the python bindings.
 
 ## Packaging
 Before packaging the project, ensure that you have completed the following:
-* You have followed the pre-build checks (https://github.com/BYU-PCCL/Holodeck/wiki/Pre-Build-Checks)
+* You have followed the [pre-build checks](https://github.com/BYU-PCCL/Holodeck/wiki/Pre-Build-Checks)
 * You know the names of the levels and agents in the world that you plan to use
-* If you are packaging for linux you have followed this tutorial: https://github.com/BYU-PCCL/Holodeck/wiki/Cross-Compiling-for-Linux
+* If you are packaging for linux you have followed [this tutorial](https://github.com/BYU-PCCL/Holodeck/wiki/Cross-Compiling-for-Linux)
 
 After packaging, you should have a directory called WindowsNoEditor or LinuxNoEditor depending on what os you packaged it for.
 
@@ -13,7 +13,7 @@ Clone the Holodeck Python Bindings and run the install.py script. This will prod
 * The "name" of each map element corresponds to the name of the level in the UE4 editor
 * The "agent_name" of each agent element is the same as the agent's name in the UE4 editor
 * The "agent_type" is correct ("UAVAgent" or "DiscreteSphereAgent")
-* The "sensors" array is correct for the agent type (see the Usage section of the ReadMe: https://github.com/BYU-PCCL/HolodeckPythonBinding/blob/master/README.md )
+* The "sensors" array is correct for the agent type (see the Usage section of the [readme](https://github.com/BYU-PCCL/HolodeckPythonBinding/blob/master/README.md) )
 
 ***
 
