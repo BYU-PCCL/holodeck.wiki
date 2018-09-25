@@ -24,7 +24,8 @@ In order to make custom worlds, you will need to write a config file to inform h
               "window_width":1280,
               "window_height":720,
               "camera_width":256,
-              "camera_height":256
+              "camera_height":256,
+              "pre_start_steps":3
            }
         ]
     }
@@ -94,7 +95,7 @@ The camera_width and camera_height defines the size of the pixel camera (what th
 
 Finally, the pre_start_steps define the number of ticks that occur before the python bindings can interact with the world. This value should always be at least 3 to avoid rendering issues that corrupt pixel camera data
 
-`"pre_start_steps":2`
+`"pre_start_steps":3`
 
 Each world can contain multiple maps and each map can contain multiple agents. 
 
