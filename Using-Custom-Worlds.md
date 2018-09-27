@@ -6,21 +6,11 @@ Before packaging the project, ensure that you have completed the following:
 * You know the names of the levels and agents in the world that you plan to use
 * If you are packaging for linux you have followed [this tutorial](https://github.com/BYU-PCCL/Holodeck/wiki/Cross-Compiling-for-Linux)
 
-After packaging, you should have a directory called WindowsNoEditor or LinuxNoEditor depending on what os you packaged it for.
+Go to File>Package Project>_operating system_ to package. After packaging, you should have a directory called WindowsNoEditor or LinuxNoEditor depending on what OS you packaged it for.
 
-## Rewriting the Config File
-Clone the Holodeck Python Bindings and run the install.py script. This will produce the folder _Holodeck_ at the location you specified. In Holodeck/worlds/(WindowsDefaultWorlds or LinuxDefaultWorlds) you will find a config.json file. This file contains information about each world and informs the python bindings of which worlds to load up. Change the file to reflect the details of your custom world by editing elements of the "maps" data field such that:
-* The "name" of each map element corresponds to the name of the level in the UE4 editor
-* The "agent_name" of each agent element is the same as the agent's name in the UE4 editor
-* The "agent_type" is correct ("UAVAgent" or "DiscreteSphereAgent")
-* The "sensors" array is correct for the agent type (see the Usage section of the [readme](https://github.com/BYU-PCCL/HolodeckPythonBinding/blob/master/README.md) )
+## Using the Packaged World
+Now a config file must be written to inform the python bindings about each level in your world. Follow the [json format](https://github.com/BYU-PCCL/HolodeckPythonBinding/wiki/The-Config-File-Format) to write the config file. When finished, put both the config file and the NoEditor folder in a directory called WindowsDefaultWorlds or LinuxDefaultWorlds.
 
-***
+The worlds are stored in the location `Users/User/Local/AppData/Holodeck` for Windows and `home/user/.local/share/holodeck` for Linux. If the holodeck directory doesn't exist, create it. Move the WindowsDefaultWorlds or LinuxDefaultWorlds into the holodeck directory. 
 
-Note that the first "name" field does not need to be named anything specific and won't cause an error if left as "DefaultWorlds". The "resx" line sets the default window size for the game and can be changed if necessary. The default map elements in the array can be deleted. The DefaultWorlds.txt file can be deleted or ignored.
-
-## Replacing the Default Worlds with Your Custom World
-The default WindowsNoEditor or LinuxNoEditor directory can now be deleted and replaced with your custom packaged world. The package directory and the config file can be relocated anywhere in the _worlds_ directory, so long as the "path" field in the config file correctly directs to the Holodeck.exe file in the package directory.
-
-## Using the World
-You can now use the env = Holodeck.make("YOUR_MAP_NAME") to run your custom world.
+You can now use `env = Holodeck.make("YOUR_MAP_NAME")` to run your custom world!
