@@ -1,4 +1,6 @@
-# Welcome to the HolodeckPythonBinding wiki!
+# Welcome to the Holodeck wiki!
 
-## Can't find what you're looking for?
-[Check out the Wiki for Holodeck's backend.](https://github.com/BYU-PCCL/Holodeck/wiki) It contains detailed information about the available sensors, among other things.
+This wiki is mostly used for development-related tasks. For user documentation, see [holodeck.readthedocs.io](holodeck.readthedocs.io).
+
+
+[Check out the Wiki for Holodeck's backend as well.](https://github.com/BYU-PCCL/Holodeck/wiki)
