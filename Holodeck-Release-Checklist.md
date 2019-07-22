@@ -40,5 +40,6 @@ This is the rough order of things that need to happen to push a release out the 
 14. Checkout master, repeat step 9 to upload the final version of the python package
 15. Upload the final binaries to S3 without the `dev` appended
 16. In `holodeck`, `holodeck-worlds`, `holodeck-engine`, and `holodeck-configs` make a release that tags the commit that the packages were generated against. This is so we can find out later exactly what was in a released version of holodeck
-16. Order pizza
-17. Wait for the bugs to roll in
+17. Update the Docker images (TODO)
+18. Order pizza
+19. Wait for the bugs to roll in
