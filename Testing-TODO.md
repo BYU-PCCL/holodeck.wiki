@@ -5,3 +5,5 @@
 - [ ] `set_physics_state()`
 - [ ] rotating the camera
 - [ ] validate rotation order of various commands
+- [ ] placing sensors with a location & rotation
+- [ ] placing sensors in sockets
