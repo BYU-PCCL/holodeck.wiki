@@ -4,3 +4,4 @@
 - [ ] Test every control scheme for every agent
 - [ ] `set_physics_state()`
 - [ ] rotating the camera
+- [ ] validate rotation order of various commands
