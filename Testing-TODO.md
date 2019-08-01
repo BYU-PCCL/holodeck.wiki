@@ -3,7 +3,9 @@
 - [ ] Test changing control scheme
 - [ ] Test every control scheme for every agent
 - [ ] `set_physics_state()`
-- [ ] rotating the camera
-- [ ] validate rotation order of various commands
-- [ ] placing sensors with a location & rotation
+- [X] rotating the camera
+- [X] validate rotation order of various commands
+- [ ] placing sensors with a rotation
+- [ ] placing sensors with a location 
 - [ ] placing sensors in sockets
+- [ ] Test every sensor on every agent (rewrite individual sensor tests to be more generalizable?) 
