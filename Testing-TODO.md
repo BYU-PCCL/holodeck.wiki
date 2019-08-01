@@ -9,3 +9,4 @@
 - [ ] placing sensors with a location 
 - [ ] placing sensors in sockets
 - [ ] Test every sensor on every agent (rewrite individual sensor tests to be more generalizable?) 
+- [ ] Test ticks_per_second (making simulation longer)
