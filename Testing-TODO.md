@@ -5,7 +5,7 @@
 - [ ] `set_physics_state()`
 - [X] rotating the camera
 - [X] validate rotation order of various commands
-- [ ] placing sensors with a rotation
+- [X] placing sensors with a rotation
 - [ ] placing sensors with a location 
 - [ ] placing sensors in sockets
 - [ ] Test every sensor on every agent (rewrite individual sensor tests to be more generalizable?) 
