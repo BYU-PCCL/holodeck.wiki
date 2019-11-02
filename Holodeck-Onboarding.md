@@ -12,7 +12,8 @@ If you find any information that is missing or out of date, this is a wiki! Edit
 - Getting `holodeck` pip package ready for development on your machine
 - Packaging the project
 - Attach to an instance of `holodeck-engine` running in editor
-- Debugging Holodeck binary
+- Debugging Holodeck binary on Windows
+- [Debugging Holodeck binary on Linux](https://github.com/BYU-PCCL/holodeck/wiki/How-to-Debug-Holodeck-Engine-on-Linux-Using-CLion)
 - Installing a build manually
 
 ### Add Content to `holodeck-engine`
