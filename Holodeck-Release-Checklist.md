@@ -22,7 +22,10 @@ This is the rough order of things that need to happen to push a release out the 
 5. Put that build on S3 (with `dev` appended to the version number), verify that the client can download it and run it on Linux. Holodeck aws account has access to the bucket at https://s3.console.aws.amazon.com/s3/buckets/holodeckworlds
 6. Run integration tests locally by having an editable install of holodeck installed (see `tests/README.md`)
 7. Run integration tests in tox by typing `tox` from the root of the holodeck repo
-8. Package a Windows version and repeat steps 5,7, and 8
+8. Package a Windows version and repeat steps 5,7, and 8.
+
+   **Remember to change the config files for the Windows packages!**
+
 9. Build the python code and upload it to pip, make sure you can install it
 
     ***MAKE SURE THE VERSION STILL HAS `dev` APPENDED TO IT***
