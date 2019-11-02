@@ -40,7 +40,7 @@ This is the rough order of things that need to happen to push a release out the 
 13. Checkout master, repeat step 9 to upload the final version of the python package
 14. Upload the final binaries to S3 without the `dev` appended
 15. In `holodeck`, `holodeck-worlds`, `holodeck-engine`, and `holodeck-configs` make a release that tags the commit that the packages were generated against. This is so we can find out later exactly what was in a released version of holodeck
-16. Update the Docker images (TODO)
+16. Update the Docker images. Sign into https://hub.docker.com/orgs/pccl with username "holodeck" and trigger builds for all 4 docker images. 
 17. Consider writing a blog post with changes on the PCCL blog. (Log into wordpress with holodeck email and standard password.
 18. Order pizza
 19. Wait for the bugs to roll in
