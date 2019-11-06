@@ -7,7 +7,7 @@ If you find any information that is missing or out of date, this is a wiki! Edit
 ![](https://i151.photobucket.com/albums/s155/xlbitchlx/Pikachu/UCPikachu.gif?width=250&height=250&crop=1:1,smart)
 
 ### Get Started
-
+- [Overview of holodeck and how the two halves communicate](https://github.com/BYU-PCCL/holodeck/wiki/Holodeck-Communication-Protocol)
 - Building `holodeck-engine`
 - Getting `holodeck` pip package ready for development on your machine
 - Packaging the project
