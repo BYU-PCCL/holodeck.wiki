@@ -9,7 +9,7 @@ If you find any information that is missing or out of date, this is a wiki! Edit
 ### Get Started
 - [Overview of holodeck and how the two halves communicate](https://github.com/BYU-PCCL/holodeck/wiki/Holodeck-Communication-Protocol)
 - Building `holodeck-engine`
-- Getting `holodeck` pip package ready for development on your machine
+- [Getting `holodeck` pip package ready for development on your machine](https://github.com/BYU-PCCL/holodeck/wiki/Developing-%60holodeck%60-package)
 - Packaging the project
 - Attach to an instance of `holodeck-engine` running in editor
 - Debugging Holodeck binary on Windows
