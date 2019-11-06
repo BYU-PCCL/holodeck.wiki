@@ -20,6 +20,9 @@ File ➡ Cook Content for Windows
 
 **From Unreal Editor:**
 
-File ➡ Package Project ➡ Windows x64/Linux
+1. File ➡ Package Project ➡ Windows x64/Linux
+   ![menus to package project](images/package-project.png)
 
-![menus to package project](images/package-project.png)
+2. Select an output folder
+    
+   I usually pick "dist" inside the root of the `holodeck-engine` repo
