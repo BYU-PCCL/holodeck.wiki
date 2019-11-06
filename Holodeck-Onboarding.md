@@ -21,4 +21,5 @@ If you find any information that is missing or out of date, this is a wiki! Edit
 - Adding Worlds
 - Adding Tasks
 
-### `holodeck` Module
+### Advanced Topics
+- [Profiling UE4](https://github.com/BYU-PCCL/holodeck/wiki/Using-the-UE4-Profiler) (improve performance)
