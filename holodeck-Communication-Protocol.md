@@ -129,3 +129,95 @@ communication between the engine and the client.
 
 ### Main Synchronization Semaphores
 
+At this point of the `__init__()` of `HolodeckEnvironment`, it creates a 
+`HolodeckClient` object, which makes two important synchronization semaphores.
+These semaphores allow the engine and the client to work in lock-step and 
+alternate back and forth (see HolodeckServer.cpp / holodeckclient.py)
+
+#### `/HOLODECK_SEMAPHORE_SERVER`
+
+- Known as `semaphore`
+  - Who came up with this name??
+- The **engine** waits on this semaphore while the **client** does whatever it 
+  wants to do
+- **Blocks the main game loop!**
+  - The engine window will appear to be locked up while it is waiting on this 
+    semaphore
+  - You can’t close the window, resize, or move it
+  - https://github.com/BYU-PCCL/holodeck/issues/18
+
+#### `/HOLODECK_SEMAPHORE_CLIENT`
+
+- Known as `semaphore2`
+- The **client** waits on this semaphore while the **engine** simulates a tick
+- When the **client** is ready for the **engine** to simulate another tick, the 
+  **client** will signal `/HOLODECK_SEMAPHORE_SERVER`
+
+We will see how these semaphores are used below.
+
+### Shared Memory Buffers
+Shared memory buffers are used for a lot in Holodeck.
+
+1. Sending commands back and forth
+   - ie spawning agents, moving viewport, etc
+2. Agents
+   - Action buffer (`uuid` + agent name)
+     - Tells the agent what input the client is providing each tick
+   - Teleport flag (`_teleport_flag`), teleport buffer (`_teleport_command`) 
+     buffer
+     - Tells if and where the agent should be teleported to
+   - Control Scheme (`_control_scheme`)
+     - Tells the engine which control scheme the agent is using (how to 
+       interpret action buffer)
+3. Sensors
+   - Sensor data buffer (agent_name `_` + sensor name)
+
+## Part 2: `.step()`
+
+Now that we have a running environment, how do we get data back and forth?
+
+We will analyze what happens for
+```python
+state, reward, terminal, _ = env.step([0, 0, 2, 1000])
+```
+to execute.
+
+### 1. Action for Agent
+First, we copy the provided action (`[0, 0, 2, 1000]`) into the agent's action 
+buffer:
+
+![](protocol/step-1.svg)
+
+### 2. Signal Server
+Next, the client signals `/HOLODECK_SEMAPHORE_SERVER` and wakes the server up.
+
+![](protocol/step-2.svg)
+
+### 3. Client waits, server processes
+
+![](protocol/step-3.svg)
+
+### 4. Server samples sensor data, copies it into buffers
+
+![](protocol/step-4.svg)
+
+### 5. Wake up client
+
+![](protocol/step-5.svg)
+
+### 6. Server blocks and waits for client to signal it again
+
+![](protocol/step-6.svg)
+
+## Remarks
+
+Some interesting things to note.
+
+1. Data copied into shared buffer persists. If an action is written, that same
+   action will be executed until another action is written. Same with sensor 
+   data.
+
+2. The engine's default UUID is `""`. This means that if you launch the engine
+   from the editor or Visual Studio, you can attach to it with a python client
+   if you specify the UUID is `""` when creating the `HolodeckEnvironment` 
+   object.
