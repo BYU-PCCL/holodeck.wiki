@@ -1,6 +1,9 @@
+## CLion
+
 #### 1. Create CLion project files
 - Open Holodeck in Unreal Engine
-- Goto File -> Generate CLion Project (this will be "Refresh CLion Project"  if the project was already generated)
+- Edit -> Editor Preferences -> General -> Source Code -> Source Code Editor -> CLion
+- File -> Generate CLion Project (this will be "Refresh CLion Project"  if the project was already generated)
 
 #### 2. Open the project in CLion
 Open the project from the project root in CLion or in Unreal Engine Editor goto File -> Open CLion
@@ -17,3 +20,18 @@ Open the project from the project root in CLion or in Unreal Engine Editor goto 
 After the setup, you should be able to goto Run -> Debug <configuration_name>, click on the debug icon on the top right corner of the toolbar or simply use Shift + F9 to debug Holodeck. 
 
 > Note: This will build the project and open Unreal Engine in debug mode. Running Holodeck in Unreal Engine should hit any reachable breakpoints you set.
+
+## VSCode
+#### 1. Create VSCode project files
+- Open Holodeck in Unreal Engine
+- Edit -> Editor Preferences -> General -> Source Code -> Source Code Editor -> VSCode
+- File -> Generate VSCode Project (this will be "Refresh VSCode Project"  if the project was already generated)
+
+#### 2. Open the project in VSCode
+Open the workspace from the project root in VSCode
+
+#### 3. Copy missing library
+Copy `libopenvr_api.so` from `{where you cloned ue4}/UnrealEngine/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_0_16/linux64` to `holodeck-engine/Binaries/Linux`
+
+#### 4. Run
+F5 to debug, Ctrl + Shift + B to build 
