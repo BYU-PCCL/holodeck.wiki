@@ -23,7 +23,7 @@ jayden@NAGA:~/dev/temp/holodeck-engine$ git lfs pull
 jayden@NAGA:~/dev/temp/holodeck-engine$
 ```
 
-### Opening Project
+### 3. Opening Project
 You should now be able to open `holodeck.uproject` in the editor.
 
 If you get an error about assets being corrupt, you didn't do a git lfs pull correctly.
@@ -33,4 +33,39 @@ If you get an error about assets being saved with a different engine version, ma
 You should see the ExampleLevel loaded up:
 
 <img src="images/editor.png" height="50%" width="50%" alt="Editor loaded up">
+
+### 4. Generate Project Files
+
+On Windows, right click the `holodeck.uproject` file in Explorer and select
+"Refresh Visual Studio Projects"
+
+On Linux, see [How to Debug Holodeck Engine on Linux](https://github.com/BYU-PCCL/holodeck/wiki/How-to-Debug-Holodeck-Engine-on-Linux) to generate the project files.
+
+This allows you to open Holodeck in an IDE and edit the C++ files, as well as 
+debug the compiled project.
+
+### 5. Cook Content
+In the Unreal Editor, go to File -> Cook Content for {Platform}. After a few 
+minutes you should get a success popup in the lower right.
+
+You must do this before you run Holodeck from the debugger.
+
+
+### 6. Run It
+From here, you can either package the project in order to launch it from the 
+client (eg using `holodeck.make()` or instantiating a `HolodeckEnvironment`), or
+by attaching the client to an instance of the engine running in a debugger or
+the Unreal editor. 
+
+TODO: Write up and link to pages explaining how to run the project here.
+
+## FAQ
+
+#### Where are all the levels/assets? 
+
+We have licensed many assets to create the levels we distribute in packages, we
+do not own them. According to the terms of those licenses, we are unable to 
+distribute them in non-cooked form. Unfortunately, what you get in the 
+holodeck-engine repo is all we can provide, sorry. You are free to create your
+own levels/worlds and license them yourselves.
 
