@@ -57,6 +57,8 @@ client (eg using `holodeck.make()` or instantiating a `HolodeckEnvironment`), or
 by attaching the client to an instance of the engine running in a debugger or
 the Unreal editor. 
 
+- [Packaging the Project](https://github.com/BYU-PCCL/holodeck/wiki/Packaging-Project)
+
 TODO: Write up and link to pages explaining how to run the project here.
 
 ## FAQ
