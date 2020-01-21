@@ -30,7 +30,6 @@ What we call "holodeck" is actually two seperate projects and git repositories.
 - Compiled binaries are downloaded and installed by holodeck package
 - Requires Unreal Developer account to install Unreal Editor and build/package 
   (see https://www.unrealengine.com/)
-- 
 
 ## Simple Usage Example
 
