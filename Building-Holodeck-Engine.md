@@ -31,3 +31,6 @@ If you get an error about assets being corrupt, you didn't do a git lfs pull cor
 If you get an error about assets being saved with a different engine version, make sure you installed the correct version.
 
 You should see the ExampleLevel loaded up:
+
+<img src="images/editor.png" height="50%" width="50%" alt="Editor loaded up">
+
