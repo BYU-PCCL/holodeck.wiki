@@ -15,6 +15,7 @@ If you find any information that is missing or out of date, this is a wiki! Edit
 - Debugging Holodeck binary on Windows
 - [Debugging Holodeck binary on Linux](https://github.com/BYU-PCCL/holodeck/wiki/How-to-Debug-Holodeck-Engine-on-Linux-Using-CLion)
 - Installing a build manually
+- Running Tests
 
 ### Add Content to `holodeck-engine`
 - Adding Agents
