@@ -17,7 +17,7 @@ Open the project from the project root in CLion or in Unreal Engine Editor goto 
 - Click OK
 
 #### 4. Run Holodeck in debug mode
-After the setup, you should be able to goto Run -> Debug <configuration_name>, click on the debug icon on the top right corner of the toolbar or simply use Shift + F9 to debug Holodeck. 
+After the setup, you should be able to click on Run -> Debug <configuration_name>, click on the debug icon on the top right corner of the toolbar or simply use Shift + F9 to debug Holodeck. 
 
 > Note: This will build the project and open Unreal Engine in debug mode. Running Holodeck in Unreal Engine should hit any reachable breakpoints you set.
 
@@ -35,3 +35,32 @@ Copy `libopenvr_api.so` from `{where you cloned ue4}/UnrealEngine/Engine/Binarie
 
 #### 4. Run
 F5 to debug, Ctrl + Shift + B to build 
+
+## Command line
+#### 1. Build from the command line:
+`{UnrealEngineDir}/Engine/Build/BatchFiles/Linux/Build.sh {ExecutableName} Linux {BuildConfiguration} {HolodeckEngineDir}/Holodeck.uproject -waitmutex`
+
+
+`ExecutableName` can be anything. The resulting executable will have this name. Typically would be Holodeck-{BuildConfiguration}. E.g. Holodeck-Debug
+
+`BuildConfiguration` must be one of:
+- `Debug`: Includes symbols for debugging both the engine and the game
+- `DebugGame`: the engine is optimized but the game's debug symbols are included so the game is debuggable
+- `Development`: enables all but the most time-consuming optimizations
+- `Shipping`: well, optimize the game and engine code
+- `Test`: same as shipping but with some console commands, stats, and profiling tools enabled
+
+
+#### 2. Run the game from the command line:
+`{HolodeckEngineDir}/Build/Linux}/{TargetName}-{Linux}-{BuildConfiguration}`
+
+> Note: If you get an error about the game not being cooked, it's probably because you did not provide a You may need to cook the project for Linux else you'd get some kind of "uncooked" game error. To cook the game for Linux, open the game in UnrealEditor click File -> Cook Content -> [PlatformName] or File -> Cook Content for Linux.
+
+#### 3. Attach a debugger to the process:
+You can use your debugger of choice to attach to the game's running process
+
+Links to helpful Unreal Engine docs
+[Packaging Projects](https://docs.unrealengine.com/en-US/Engine/Basics/Projects/Packaging/index.html)
+[Build configuration] (https://docs.unrealengine.com/en-US/Programming/Development/CompilingProjects/index.html)
+
+
