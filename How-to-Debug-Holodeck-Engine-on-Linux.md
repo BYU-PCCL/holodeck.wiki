@@ -59,8 +59,8 @@ F5 to debug, Ctrl + Shift + B to build
 #### 3. Attach a debugger to the process:
 You can use your debugger of choice to attach to the game's running process
 
-Links to helpful Unreal Engine docs
+#### Links to helpful Unreal Engine docs:
+
 [Packaging Projects](https://docs.unrealengine.com/en-US/Engine/Basics/Projects/Packaging/index.html)
-[Build configuration] (https://docs.unrealengine.com/en-US/Programming/Development/CompilingProjects/index.html)
 
-
+[Build configuration](https://docs.unrealengine.com/en-US/Programming/Development/CompilingProjects/index.html)
