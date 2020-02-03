@@ -38,10 +38,10 @@ F5 to debug, Ctrl + Shift + B to build
 
 ## Command line
 #### 1. Build from the command line:
-`{UnrealEngineDir}/Engine/Build/BatchFiles/Linux/Build.sh {ExecutableName} Linux {BuildConfiguration} {HolodeckEngineDir}/Holodeck.uproject -waitmutex`
+`{UnrealEngineDir}/Engine/Build/BatchFiles/Linux/Build.sh holodeck Linux {BuildConfiguration} {HolodeckEngineDir}/Holodeck.uproject -waitmutex`
 
 
-`ExecutableName` can be anything. The resulting executable will have this name. Typically would be Holodeck-{BuildConfiguration}. E.g. Holodeck-Debug
+`ExecutableName` can be anything. The resulting executable will have this name. Typically would be Holodeck-{BuildConfiguration}. E.g. Holodeck-Debug. If you get a couldn't find target rules error just use "holodeck"
 
 `BuildConfiguration` must be one of:
 - `Debug`: Includes symbols for debugging both the engine and the game
