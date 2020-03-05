@@ -1,6 +1,9 @@
 When working on `holodeck` or `holodeck-engine`, you may be wondering how to
 debug your code. 
 
+- [Modifying the `holodeck` package](#modifying-%60holodeck%60-package)
+- [Modifying the `holodeck-engine` project](#Modifying-%60holodeck-engine%60)
+
 ## Modifying `holodeck` package
 
 If you are just modifying the Python package, you just need to make sure that
