@@ -26,3 +26,29 @@ File ➡ Cook Content for Windows
 2. Select an output folder
     
    I usually pick "dist" inside the root of the `holodeck-engine` repo
+
+## Place in install directory
+
+In order to be able to call `holodeck.make()`, you will need to place the 
+packaged engine in [holodeck's package install directory](https://holodeck.readthedocs.io/en/latest/packages/docs/installation.html).
+
+Make sure the version in the path matches the output of the 
+`holdoeck.util.get_holodeck_version` command.
+
+1. Copy contents of `dist` folder into the package path found above.
+   
+   ```
+   + worlds
+   |--+ PackageName
+      |-- config.json
+      |-- WorldName-ScenarioName.json
+      |--+ LinuxNoEditor (output from dist folder)
+         | UE4 build output
+   ```
+
+2. Copy configurations from `holodeck-configs`
+   
+   Make sure to edit the `"path"` in the package-level `config.json` to match
+   the platform (Windows or Linux)
+
+ 

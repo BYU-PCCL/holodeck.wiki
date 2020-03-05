@@ -39,7 +39,7 @@ You should see the ExampleLevel loaded up:
 On Windows, right click the `holodeck.uproject` file in Explorer and select
 "Refresh Visual Studio Projects"
 
-On Linux, see [How to Debug Holodeck Engine on Linux](https://github.com/BYU-PCCL/holodeck/wiki/How-to-Debug-Holodeck-Engine-on-Linux) to generate the project files.
+On Linux, see [How to Debug Holodeck Engine on Linux](https://github.com/BYU-PCCL/holodeck/wiki/How-to-Configure-Debugger-on-Linux) to generate the project files.
 
 This allows you to open Holodeck in an IDE and edit the C++ files, as well as 
 debug the compiled project.
