@@ -1,7 +1,7 @@
 ## Automated tests that need to be written
 
-- [ ] Test changing control scheme
-- [ ] Test every control scheme for every agent
+- [ ] Test changing control scheme (`set_control_scheme` - should we remove from Environment class?)
+- [ ] Test every control scheme for every agent (many are untested right now)
 - [ ] `set_physics_state()`
 - [X] rotating the camera
 - [X] validate rotation order of various commands
