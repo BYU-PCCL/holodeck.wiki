@@ -12,3 +12,4 @@
 - [ ] Test `ticks_per_second` (making simulation longer)
 - [ ] test_joint_rotation_sensor could be parameterized instead of looping over an array
 - [ ] `has_camera` - do we even need this?
+- [ ] Test tagging an prop and using it in a task
