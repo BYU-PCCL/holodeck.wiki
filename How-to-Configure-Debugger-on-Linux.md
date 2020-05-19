@@ -54,7 +54,7 @@ F5 to debug, Ctrl + Shift + B to build
 #### 2. Run the game from the command line:
 `{HolodeckEngineDir}/Build/Linux}/{TargetName}-{Linux}-{BuildConfiguration}`
 
-> Note: If you get an error about the game not being cooked, it's probably because you did not provide a You may need to cook the project for Linux else you'd get some kind of "uncooked" game error. To cook the game for Linux, open the game in UnrealEditor click File -> Cook Content -> [PlatformName] or File -> Cook Content for Linux.
+> Note: You may need to cook the project for Linux else you'd get some kind of "uncooked" game error. To cook the game for Linux, open the game in UnrealEditor click File -> Cook Content -> [PlatformName] or File -> Cook Content for Linux.
 
 #### 3. Attach a debugger to the process:
 You can use your debugger of choice to attach to the game's running process
