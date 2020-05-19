@@ -9,12 +9,13 @@
 Open the project from the project root in CLion or in Unreal Engine Editor goto File -> Open CLion
 
 #### 3. Edit the configurations
+**Note:** You need to copy libopenvr_api.so from `{where you cloned ue4}/UnrealEngine/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_0_16/linux64` to `holodeck-engine/Binaries/Linux` to be able to run/debug the game following these instructions.
 - In CLion goto Run -> Edit Configurations (also available in the run section of the toolbar)
-- Select Holodeck on the left (doesn't really matter, you can choose any configuration and edit the name to what you want)
-- Set the value in `Executable` to be the path to the Unreal Engine Launcher (wherever you installed Unreal Engine). For me it's `~/repos/UnrealEngine/Engine/Binaries/Linux/UE4Editor`
-- For `Program arguments` enter `"$PROJECT_DIR$/Holodeck.uproject" -UNATTENDED`
-> Note: Include the quotes between $ and .uproject
+- Select Holodeck-Linux-DebugGame
+- Set the value in `Executable` to {HOLODECK-ENGINE-ROOT}/Binaries/Linux/Holodeck-Linux-DebugGame
+- Leave 'Program arguments` blank. Alternatively, you can specify the map/world to load e.g `TestWorld`
 - Click OK
+- Use the debug icon to debug the game or press `Shift + F9`
 
 #### 4. Run Holodeck in debug mode
 After the setup, you should be able to click on Run -> Debug <configuration_name>, click on the debug icon on the top right corner of the toolbar or simply use Shift + F9 to debug Holodeck. 
