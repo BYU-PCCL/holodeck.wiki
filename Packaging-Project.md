@@ -7,6 +7,9 @@ This process will compile the C++ code for Holodeck and "cook" the `.uasset`
 files (including blueprints!) into one large `.pak` file, and create the 
 directory structure needed.
 
+## Adding Holodeck Worlds
+The finished package will only contain the worlds (called "levels" in the editor) that are added into the project. The `holodeck-engine` repo only contains the example level. The rest of the worlds are found in the [holodeck-worlds repo](https://github.com/BYU-PCCL/holodeck-worlds), which contains multiple vanilla unreal projects. To add them to the project, clone the worlds repo and copy the `Content` folder from the worlds you want to add. Paste this folder into the `holodeck-engine` repo and allow it to overwrite any conflicting files. 
+
 ## Cooking Content
 When you are running `holodeck-engine` from Visual Studio, you may need to cook
 the content to "refresh" the assets, levels, and blueprints that 
@@ -48,7 +51,7 @@ Make sure the version in the path matches the output of the
 
 2. Copy configurations from `holodeck-configs`
    
-   Make sure to edit the `"path"` in the package-level `config.json` to match
-   the platform (Windows or Linux)
+   ***IMPORTANT*** Make sure to edit the `"path"` in the package-level `config.json` to match
+   the platform (Windows or Linux). This is a common missed step.
 
  
