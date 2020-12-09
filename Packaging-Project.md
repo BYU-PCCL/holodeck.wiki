@@ -7,6 +7,8 @@ This process will compile the C++ code for Holodeck and "cook" the `.uasset`
 files (including blueprints!) into one large `.pak` file, and create the 
 directory structure needed.
 
+[Visual aid](https://lucid.app/lucidchart/invitations/accept/b6a8ee14-4fd7-44ca-a73f-39d77de9200e)
+
 ## Adding Holodeck Worlds
 The finished package will only contain the worlds (called "levels" in the editor) that are added into the project. The `holodeck-engine` repo only contains the example level. The rest of the worlds are found in the [holodeck-worlds repo](https://github.com/BYU-PCCL/holodeck-worlds), which contains multiple vanilla unreal projects. To add them to the project, clone the worlds repo and copy the `Content` folder from the worlds you want to add. Paste this folder into the `holodeck-engine` repo and allow it to overwrite any conflicting files. 
 
