@@ -1,5 +1,3 @@
-# Configuring Continuous Integration
-
 There is a `Jenkinsfile` included in this repo for use with Jenkins Blue Ocean. Our CI setup makes use of the following:
 
 - Docker
