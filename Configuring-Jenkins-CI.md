@@ -1,4 +1,4 @@
-There is a `Jenkinsfile` included in this repo for use with Jenkins Blue Ocean. Our CI setup makes use of the following:
+There is a `Jenkinsfile` included in this [holodeck-engine](https://github.com/BYU-PCCL/holodeck-engine) repo for use with Jenkins Blue Ocean. Our CI setup makes use of the following:
 
 - Docker
 - The `jenkinsci/blueocean` [docker image](https://hub.docker.com/r/jenkinsci/blueocean/)
@@ -60,7 +60,7 @@ We run Jenkins in a docker container, and use a Docker volume to persist data (i
     - `--rm` cleans up any temporary volumes
     - `-p 80:8080` forwards port 8080 in the container to port 80 on the host
     - `-v jenkins-data..` binds `/var/jenkins_home` in the container to the docker volume `jenkins-data`
-    - `-v -v /var/run/docker.sock...` allows the Jenkins instance inside the container to access the docker deamon outside of the container so that the dockerized Jenkins can have docker containers for builds.
+    - `-v -v /var/run/docker.sock...` allows the Jenkins instance inside the container to access the docker daemon outside of the container so that the dockerized Jenkins can have docker containers for builds.
 
       (we heard you liked docker so we put docker inside your docker so you can docker while you docker)
 
@@ -107,9 +107,9 @@ We run Jenkins in a docker container, and use a Docker volume to persist data (i
    c. Select the "Scan Repository Triggers" tab
    d. Check "Periodically if not otherwise run" and choose a short interval, like 5 minutes or so.
 
-   If it doesn't there could be an issue with the Jenkins server being publicly accessible, if it isn't on the open internet, Github won't be able to use webhooks to notifiy Jenkins of a new commit or PR. You will have to manually make Jenkins scan the repo every time:
+   If it doesn't there could be an issue with the Jenkins server being publicly accessible, if it isn't on the open internet, Github won't be able to use webhooks to notify Jenkins of a new commit or PR. You will have to manually make Jenkins scan the repo every time:
 
    - Open the configuration for the pipeline
    - "Scan Repository Now" on the left
 
-   If the server is publically availible and build still aren't automatically happening, you may be a victim of [JENKINS-50883](https://issues.jenkins-ci.org/browse/JENKINS-50883). [See this blog post](http://jayd.ml/jenkins/2019/03/05/jenkins-pipeline-webhooks)
+   If the server is publicly available and builds still aren't automatically happening, you may be a victim of [JENKINS-50883](https://issues.jenkins-ci.org/browse/JENKINS-50883). [See this blog post](http://jayd.ml/jenkins/2019/03/05/jenkins-pipeline-webhooks)
